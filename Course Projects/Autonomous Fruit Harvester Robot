@@ -1,0 +1,20 @@
+## Fruit Harvester Robot 
+
+#Overview
+This project was created at Worcester Polytechnic Institute for RBE1001: Introduction To Robotics with a 3 person team. The goal of
+this project was to design, build, and program a robot that could travel through a orchard based field, harvest fruit from different
+heights, and then discard them on diffent sides of the field using April Tags based on the color of the fruit the harvest was.
+
+The final robot had a four wheel drive train, a 3D printed hopper to store and harvest fruit, reflectance sensors, 
+an vision camera, an inertial sensor, and bumper sensing. 
+
+My primary contributions to this project were  the robots autonomus software, control system, and desgining. I wrote most if not
+all the software behind this project, including calculations, control of PID tuning, swing-turn motion and state machine architecture.
+
+*Course*: RBE1001 - Introduction to Robotics 
+*Institution*: Worcester Polytechnic Institute
+*Project Date*: March 2026 – May 2026
+
+
+
+
