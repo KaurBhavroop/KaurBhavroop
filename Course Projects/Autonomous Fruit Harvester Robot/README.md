@@ -12,7 +12,7 @@ My primary contributions were the robot's autonomous software, control system, a
 **Institution:** Worcester Polytechnic Institute \
 **Project Date:** March 2026 – May 2026
 <p align="center">
-  <img src="images/final-robot.png" width="750">
+  <img src="Course Projects/Autonomous Fruit Harvester Robot/images/finalRobot.jpg" width="750">
 </p>
 
 <p align="center"><em>Final autonomous fruit-harvesting robot.</em></p>
