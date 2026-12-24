@@ -1,6 +1,6 @@
 ## Fruit Harvester Robot 
 
-#Overview
+# Overview
 This project was created at Worcester Polytechnic Institute for RBE1001: Introduction To Robotics with a 3 person team. The goal of
 this project was to design, build, and program a robot that could travel through a orchard based field, harvest fruit from different
 heights, and then discard them on diffent sides of the field using April Tags based on the color of the fruit the harvest was.
