@@ -11,3 +11,6 @@ My primary contributions were the robot's autonomous software, control system, a
 **Course:** RBE1001 - Introduction to Robotics \
 **Institution:** Worcester Polytechnic Institute \
 **Project Date:** March 2026 – May 2026
+
+![Final Autonomous Fruit Harverster Robot](Course Projects/Autonomous Fruit Harvester Robot/images/finalRobot.jpg)
+
