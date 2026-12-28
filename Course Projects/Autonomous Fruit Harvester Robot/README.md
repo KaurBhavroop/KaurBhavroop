@@ -38,7 +38,7 @@ To accomplish these objectives, our team needed to tightly integrate the robot's
 
 # Mechanical Systems
 
-The project evolved through several rounds of design planning and iteration. We started from the course base bot and built on it using our goals and what we learned in labs.
+The project evolved through several rounds of design planning and iteration. We started from a base bot and built on it using our goals and what we learned in labs.
 
 ## Harvester Prototypes
 
