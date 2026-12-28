@@ -47,8 +47,8 @@ We rapid-prototyped two harvesting mechanisms to prove each concept before commi
 **Chain Jail** wrapped an open chain under the fruit and tightened it with a sprocket, mounted on two racks (one driven, one passive).
 
 <p align="center">
-  <img src="images/chain-jail-prototype.jpg" width="400">
-  <img src="images/chain-jail-lift.jpg" width="400">
+  <img src="images/chainjail1.jpg" width="400">
+  <img src="images/chainjail2.jpg" width="400">
 </p>
 
 **Basket** mounted to the end of the base bot's arm. The robot drives past the fruit, then backs up with the basket underneath so a plate knocks the fruit loose.
