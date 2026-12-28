@@ -54,7 +54,7 @@ We rapid-prototyped two harvesting mechanisms to prove each concept before commi
 **Basket** mounted to the end of the base bot's arm. The robot drives past the fruit, then backs up with the basket underneath so a plate knocks the fruit loose.
 
 <p align="center">
-  <img src="images/basket-sketch.jpg" width="400">
+  <img src="images/Picture3.jpg" width="400">
 </p>
 
 ## Choosing a Design
@@ -62,7 +62,7 @@ We rapid-prototyped two harvesting mechanisms to prove each concept before commi
 We listed pros, cons, and possible changes for each prototype, rated each from 1 to 5 by impact, then added the pros and subtracted the cons. The basket scored higher thanks to its simplicity and functionality.
 
 <p align="center">
-  <img src="images/decision-matrix.jpg" width="500">
+  <img src="images/proscons.jpg" width="500">
 </p>
 
 ## Final Basket Design
@@ -74,9 +74,9 @@ The final design is a fully 3D-printed basket with an AI vision sensor on its fr
 - The protruding beams then caught on trees, so we designed printed end caps.
 
 <p align="center">
-  <img src="images/cad-basket.png" width="32%">
-  <img src="images/cad-plate.png" width="32%">
-  <img src="images/cad-end-cap.jpg" width="32%">
+  <img src="images/picture4.png" width="32%">
+  <img src="images/picture5.png" width="32%">
+  <img src="images/picture6.png" width="32%">
 </p>
 
 <p align="center"><em>CAD models of the basket, plate, and end cap.</em></p>
