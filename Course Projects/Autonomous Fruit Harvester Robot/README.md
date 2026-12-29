@@ -82,8 +82,9 @@ The final design is a fully 3D-printed basket with an AI vision sensor on its fr
 <p align="center"><em>CAD models of the basket, plate, and end cap.</em></p>
 
 <p align="center">
-  <img src="images/Picture2.png" width="32%">
-  <img src="images/Picture3.png" width="32%">
+    <img src="images/Picture2.jpg" width="400">
+    <img src="images/Picture3.jpg" width="400">
+
 </p>
 
 ## Drivetrain
