@@ -74,7 +74,7 @@ The final design is a fully 3D-printed basket with an AI vision sensor on its fr
 - The protruding beams then caught on trees, so we designed printed end caps.
 
 <p align="center">
-  <img src="images/Picture4.jpg" width="32%">
+  <img src="images/Picture4.png" width="32%">
 </p>
 
 <p align="center"><em>CAD models of the basket, plate, and end cap.</em></p>
