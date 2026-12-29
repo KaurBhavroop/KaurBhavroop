@@ -75,8 +75,6 @@ The final design is a fully 3D-printed basket with an AI vision sensor on its fr
 
 <p align="center">
   <img src="images/Picture4.jpg" width="32%">
-  <img src="images/Picture5.jpg" width="32%">
-  <img src="images/Picture6.jpg" width="32%">
 </p>
 
 <p align="center"><em>CAD models of the basket, plate, and end cap.</em></p>
