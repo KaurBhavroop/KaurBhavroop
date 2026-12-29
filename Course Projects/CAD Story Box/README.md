@@ -61,13 +61,13 @@ how to be same around the fire.
 
 Here, the robot looks at the fire and sees that theres no one to put it out, so the robot will slide forward, mechanicallly 
 using the **crank slide** to showcase that movement. Next to the robot water is moving rotationally to indicate the water power
-from the robot, mechanically done with **bevel gears**. 
+from the robot, mechanically done with **bevel gears **. 
 
 <p align="center">
-  <img src="images/story4.jpg" width="400">
   <img src="images/story5.jpg" width="400">
+  <img src="images/story6.jpg" width="400">
 </p>
-
+**
 On the otherside of the box, the **cam box** mimics the fire in its movement of up and down, and the smoke is arising from the 
 smoke, moving from a **pulley system** that is behind the cam box.
 ---
