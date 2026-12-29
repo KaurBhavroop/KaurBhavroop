@@ -54,7 +54,7 @@ We rapid-prototyped two harvesting mechanisms to prove each concept before commi
 **Basket** mounted to the end of the base bot's arm. The robot drives past the fruit, then backs up with the basket underneath so a plate knocks the fruit loose.
 
 <p align="center">
-  <img src="images/Picture3.jpg" width="400">
+  <img src="images/basketsketch.png" width="300">
 </p>
 
 ## Choosing a Design
@@ -74,14 +74,16 @@ The final design is a fully 3D-printed basket with an AI vision sensor on its fr
 - The protruding beams then caught on trees, so we designed printed end caps.
 
 <p align="center">
+  <img src="images/Picture6.png" width="32%">
+  <img src="images/Picture5.png" width="32%">
   <img src="images/Picture4.png" width="32%">
 </p>
 
 <p align="center"><em>CAD models of the basket, plate, and end cap.</em></p>
 
 <p align="center">
-  <img src="images/robot-side.jpg" width="400">
-  <img src="images/basket-extended.jpg" width="400">
+  <img src="images/Picture2.png" width="400">
+  <img src="images/Picture3.png" width="400">
 </p>
 
 ## Drivetrain
@@ -103,11 +105,6 @@ The autonomous program joins separate behaviors (driving, fruit detection, harve
 - Following field lines
 - Delivering fruit to its basket
 
-<p align="center">
-  <img src="images/planned-path.jpg" width="200">
-</p>
-
-<p align="center"><em>Our planned path through the field.</em></p>
 
 ## Motion Control
 
