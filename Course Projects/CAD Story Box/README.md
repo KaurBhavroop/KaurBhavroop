@@ -69,7 +69,7 @@ from the robot, mechanically done with **bevel gears **.
 </p>
 **
 On the otherside of the box, the **cam box** mimics the fire in its movement of up and down, and the smoke is arising from the 
-smoke, moving from a **pulley system** that is behind the cam box.
+smoke, moving from a **pulley system** that is behind the cam box.**
 ---
 ## Modeling the Story 
 
