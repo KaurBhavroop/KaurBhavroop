@@ -6,7 +6,7 @@ This project was created at Worcester Polytechnic Institute for RBE1001: Introdu
 
 The final robot had a four-wheel drivetrain, a 3D-printed hopper to harvest and store fruit, reflectance sensors, a vision camera, an inertial sensor, and bumper sensing.
 
-My primary contributions were the robot's autonomous software, control system, and design. I wrote most, if not all, of the software behind this project, including calculations, PID tuning and control, swing-turn motion, and the state machine architecture.
+My primary contributions were the robot's autonomous software, control system, and design. I wrote most, if not all, of the software behind this project, PID tuning and control, and the state machine architecture.
 
 **Course:** RBE1001 - Introduction to Robotics \
 **Institution:** Worcester Polytechnic Institute \
@@ -96,7 +96,14 @@ The four-wheel drivetrain uses traction wheels on one axle and omni wheels on th
 
 The autonomous program joins separate behaviors (driving, fruit detection, harvesting, and delivery) into one continuous sequence, built around a state machine.
 
-<!-- Add your states and what triggers each transition -->
+| State | What the robot does |
+|---|---|
+| **Idle** | Waits to begin the autonomous routine. |
+| **Up Ramp** | Drives up the field ramp, using the inertial sensor. |
+| **Docking to Fruit** | Uses the AI vision sensor to line up with a fruit for harvesting. |
+| **Find Line** | Searches for a field line to navigate from. |
+| **Navigate Line Follow** | Follows the field line toward the delivery area. |
+| **Fruit Drop** | Deposits the fruit into its basket. |
 
 - Climbing the ramp using the inertial sensor
 - Recognizing fruit and docking to it with the AI vision sensor
@@ -108,10 +115,13 @@ The autonomous program joins separate behaviors (driving, fruit detection, harve
 
 ## Motion Control
 
-I used PID control and swing turns to move the robot.
+I used PID (Proportional-Integral-Derivative) control to make the robot's movement more accurate and consistent. The controller repeatedly compares where the robot should be with what its sensors report, then adjusts motor output to reduce that error.
 
-<!-- Add which motions use PID, the sensor feedback for each, and how you tuned them -->
+- **Proportional** responds to the current error, so the robot pushes harder when it is farther from its target.
+- **Integral** builds up over time to correct small errors that remain.
+- **Derivative** reacts to how quickly the error is changing, which helps reduce overshoot.
 
+I tuned the controller experimentally: I ran the robot, observed how it behaved, adjusted the gains, and repeated until the motion was more accurate and consistent.
 ## Delivery
 
 We planned to identify each basket by its AprilTag, but the camera couldn't reliably see the tags. The main autonomous routine instead matched each fruit to an ultrasonic rangefinder distance to estimate its basket's position. We wrote AprilTag code that worked, but it was not included in the main routine.
@@ -133,4 +143,6 @@ The robot could harvest fruit, but not always consistently. Our next improvement
 
 # Source Code
 
+
+The original project source code is available here:
 [View the RBE 1001 robot code](https://github.com/KaurBhavroop/KaurBhavroop/blob/main/Course%20Projects/Autonomous%20Fruit%20Harvester%20Robot/src/autonomous.py)
