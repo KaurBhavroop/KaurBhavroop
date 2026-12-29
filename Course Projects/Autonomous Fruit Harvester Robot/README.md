@@ -133,4 +133,4 @@ The robot could harvest fruit, but not always consistently. Our next improvement
 
 # Source Code
 
-<!-- Add your code to the repo and link it here, e.g. [View the code](src/main.py) -->
+[View the code](Course Projects/Autonomous Fruit Harvester Robot/src/autonomous.py)
