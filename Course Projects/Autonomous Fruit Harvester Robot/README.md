@@ -133,4 +133,4 @@ The robot could harvest fruit, but not always consistently. Our next improvement
 
 # Source Code
 
-[View the code](Course Projects/Autonomous Fruit Harvester Robot/src/autonomous.py)
+[View the RBE 1001 robot code](https://github.com/KaurBhavroop/KaurBhavroop/blob/main/Course%20Projects/Autonomous%20Fruit%20Harvester%20Robot/src/autonomous.py)
